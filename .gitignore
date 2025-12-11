@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+**/bin/
+**/obj/
+*.db
+
+# Node
+node_modules/
+.next/
+dist/
+.env
+.DS_Store
+
+# uploads (do not commit uploaded files)
+backend/uploads/
